@@ -12,8 +12,7 @@ title: Musicisti
 | ![Beatriz](img/beatriz.jpg) | **Beatriz Pisciotti** – Voce e Percussioni minori. ![Bio Beatriz](./biografia/bio_beatriz.md) |
 | **Gianluigi Stragapede** – Voce. ![Bio Gigi](./biografia/bio_gigi.md) | ![Gianluigi Stragapede](img/gigi.jpg) |
 | ![Ale](img/ale.jpg) | **Alessandro Fiori** – Basso. ![Bio Ale](./biografia/bio_ale.md) |
-| **Victor Giraldo** – Voce e percussioni. ![Bio Victor](./biografia/bio_victor.md) | ![Victori Giraldo](img/victor.jpg) |
-| ![Carmine](img/carmine.jpg) | **Carmine Esposito** – Djambè. ![Bio Carmine](./biografia/bio_carmine.md) |
+| **Carmine Pesce** – Voce e percussioni. ![Bio Carmine](./biografia/bio_carmine.md) | ![Carmine pesce](img/carmine.jpg) |
 
 
 
