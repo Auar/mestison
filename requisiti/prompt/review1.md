@@ -37,3 +37,7 @@ Nei contenuti in ./musicisti/biografia/bio_luis.md è stata aggiornata l'immagin
 # Modifica 7
 
 Nella sezione contatti rivedere i contenuti in ./materiale/sezioni/contatti/contatti.md, separando i contenuti come descritto.
+
+# Modifica 8
+
+Dovre trovi i test "Facebook Instagram YouTube Email" nella bottom bar sostituire il testo con le immagini ufficiali dei social
