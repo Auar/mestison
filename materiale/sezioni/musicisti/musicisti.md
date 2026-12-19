@@ -13,6 +13,7 @@ title: Musicisti
 | **Gianluigi Stragapede** – Voce. ![Bio Gigi](./biografia/bio_gigi.md) | ![Gianluigi Stragapede](img/gigi.jpg) |
 | ![Ale](img/ale.jpg) | **Alessandro Fiori** – Basso. ![Bio Ale](./biografia/bio_ale.md) |
 | **Carmine Pesce** – Voce e percussioni. ![Bio Carmine](./biografia/bio_carmine.md) | ![Carmine pesce](img/carmine.jpg) |
+| ![Diego](img/diego.png) | **Diego Drake Stones** – Chitarra. ![Bio Diego](./biografia/bio_diego.md) |
 
 
 
