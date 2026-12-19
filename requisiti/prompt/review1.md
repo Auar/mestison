@@ -41,3 +41,11 @@ Nella sezione contatti rivedere i contenuti in ./materiale/sezioni/contatti/cont
 # Modifica 8
 
 Dovre trovi i test "Facebook Instagram YouTube Email" nella bottom bar sostituire il testo con le immagini ufficiali dei social
+
+# Modifica 9
+
+Nella parte bottom di tutte le pagine del sito sono presenti i collegamenti a facebbok e instagram, sostituir ei rifimenti a link con i seguenti:
+
+Facebook -> https://www.facebook.com/profile.php?id=100056871173253
+Instagram -> https://www.instagram.com/mestisonmusic/
+youtune -> https://www.youtube.com/@mestisonmusicaafrocaraibic8363
