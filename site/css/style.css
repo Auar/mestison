@@ -473,6 +473,10 @@ hr {
   object-fit: cover;
 }
 
+#luis .musician__media img {
+  object-position: center top;
+}
+
 .musician__media--natural img {
   aspect-ratio: auto;
   object-fit: contain;
